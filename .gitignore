@@ -1,0 +1,6 @@
+.env
+leads.json
+__pycache__/
+*.pyc
+venv/
+.venv/
